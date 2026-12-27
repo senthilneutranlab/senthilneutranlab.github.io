@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Jyoti completes her DAC
-Date : 2026-03-01
 author: 
 #feature-img: ""
 #thumbnail: ""

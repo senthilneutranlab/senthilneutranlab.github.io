@@ -55,7 +55,7 @@ hide: false
 - Kavungal D, Morro E, Kumar ST, Dagli B, Lashuel HA, Altug H. (2025) Nanoplasmonic Infrared Microarray Sensor Enabling Structural Protein Biomarker-Based Drug Screening for Neurodegenerative Diseases. **Adv Sci (Weinh)**. 2025 Oct;12(39):e00320. [https://doi.org/10.1002/advs.202500320](https://doi.org/10.1002/advs.202500320)
 
 
-- Altay, M. F., Kumar, S. T., Burtscher, J., Jagannath, S., Strand, C., Miki, Y., Parkkinen, L., Holton, J. L., & Lashuel, H. A. (2024). Development and validation of an expanded antibody toolset that captures alpha-synuclein pathological diversity in Lewy body diseases. **Npj Parkinson S Disease**, 9(1). [https://doi.org/10.1038/s41531-023-00604-y](https://doi.org/10.1038/s41531-023-00604-y)
+- Altay, M. F., Kumar, S. T., Burtscher, J., Jagannath, S., Strand, C., Miki, Y., Parkkinen, L., Holton, J. L., & Lashuel, H. A. (2024). Development and validation of an expanded antibody toolset that captures alpha-synuclein pathological diversity in Lewy body diseases. **npj Parkinson's Disease**, 9(1). [https://doi.org/10.1038/s41531-023-00604-y](https://doi.org/10.1038/s41531-023-00604-y)
 
 
 - Kavungal, D., Magalhães, P., Kumar, S. T., Kolla, R., Lashuel, H. A., & Altug, H. (2023). Artificial intelligence–coupled plasmonic infrared sensor for detection of structural protein biomarkers in neurodegenerative diseases. **Science Advances**, 9(28). [https://doi.org/10.1126/sciadv.adg9644](https://doi.org/10.1126/sciadv.adg9644)

@@ -79,7 +79,7 @@ hide: false
 {% for labstaff in site.data.labstaff %}
 
 <div class="member-card {% if labstaff.profile %}clickable{% endif %}"
-     {% if intern.profile %}
+     {% if labstaff.profile %}
      onclick="window.location='{{ labstaff.profile | relative_url }}';"
      {% endif %}>
 
